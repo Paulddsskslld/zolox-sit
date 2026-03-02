@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Zolox — Portfolio</title>
+<style>
+  body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background: #111;
+    color: #eee;
+    text-align: center;
+  }
+  .header {
+    padding: 40px 20px;
+  }
+  .logo {
+    width: 140px;
+    margin-bottom: 10px;
+    filter: drop-shadow(0 0 12px #ff003c);
+  }
+  h1 {
+    margin: 10px 0;
+    font-size: 2.8em;
+    color: #f04;
+    letter-spacing: 2px;
+  }
+  .bio {
+    max-width: 650px;
+    margin: 10px auto 30px;
+    font-size: 1.2em;
+    line-height: 1.5em;
+    opacity: 0.85;
+  }
+  .button {
+    display: inline-block;
+    margin: 10px 10px 30px;
+    padding: 12px 30px;
+    background: #f04;
+    color: white;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: transform 0.3s ease;
+  }
+  .button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 15px #f04;
+  }
+  .section-title {
+    margin-top: 50px;
+    font-size: 2em;
+    color: #f04;
+  }
+  .videos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+  }
+  .video-box {
+    width: 300px;
+  }
+  .video-box iframe {
+    width: 100%;
+    height: 170px;
+    border: none;
+    border-radius: 8px;
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+
+  <!-- Logo SVG intégré -->
+  <img src="logo.svg" alt="Logo Zolox" class="logo" />
+
+  <h1>Zolox</h1>
+
+  <div class="bio">
+    Bienvenue 🤗 dans mon monde imaginaire du dessin 🎨!  
+    Je fais plein de concepts 💡 basés sur le dessin ✍️ et  
+    je vous montre mon évolution dans cet univers 🌍✍️
+  </div>
+
+  <a class="button" href="https://instagram.com/Zolox_art_off" target="_blank" rel="noopener noreferrer">
+    Voir sur Instagram
+  </a>
+  <a class="button" href="https://www.youtube.com/@Zoloxart" target="_blank" rel="noopener noreferrer">
+    Voir sur YouTube
+  </a>
+</div>
+
+<div class="section-title">Vidéos Shorts récentes</div>
+<div class="videos">
+
+  <!-- Exemple vidéos (remplace SHORT_ID par les vrais IDs) -->
+  <div class="video-box">
+    <iframe src="https://www.youtube.com/embed/SHORT_ID_1" allowfullscreen></iframe>
+  </div>
+  <div class="video-box">
+    <iframe src="https://www.youtube.com/embed/SHORT_ID_2" allowfullscreen></iframe>
+  </div>
+  <div class="video-box">
+    <iframe src="https://www.youtube.com/embed/SHORT_ID_3" allowfullscreen></iframe>
+  </div>
+
+</div>
+
+</body>
+</html>
